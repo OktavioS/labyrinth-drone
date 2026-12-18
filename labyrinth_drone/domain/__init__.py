@@ -1,0 +1,1 @@
+"""Пакет labyrinth_drone."""

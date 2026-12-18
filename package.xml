@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>labyrinth_drone</name>
+  <version>1.0.0</version>
+  <description>Автономний політ дрона лабіринтом: Dijkstra, LiDAR, ArduPilot SITL, ROS 2</description>
+  <maintainer email="student@example.com">Денис Сковоронок</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>topic_tools</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ardupilot_sitl</exec_depend>
+  <exec_depend>ardupilot_gz_description</exec_depend>
+  <exec_depend>ardupilot_gz_gazebo</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

@@ -1,0 +1,52 @@
+# Параметри вузлів. Аргументи запуску (make fly ARGS="...") мають вищий пріоритет.
+autopilot:
+  ros__parameters:
+    altitude: 1.6             # робоча висота, м
+    climb_gain: 0.8
+    climb_limit: 0.5
+    command_timeout: 1.0      # без нових команд дрон зупиняється, с
+    ack_timeout: 3.0
+
+mapper:
+  ros__parameters:
+    size: 23.0                # сторона карти, м
+    resolution: 0.05          # клітина карти, м
+    max_range: 8.0            # робоча дальність LiDAR, м
+    publish_period: 0.5
+
+planner:
+  ros__parameters:
+    unknown_price: 2.0        # крок невідомою клітиною дорожчий удвічі
+    coarseness: 2             # клітина пошуку 0,10 м
+    approach: 0.35            # підхід до точки, що стоїть ближче до стіни, ніж відступ
+    approach_clearance: 0.35   # найменший відступ на цьому підході, м
+
+pilot:
+  ros__parameters:
+    rate: 20.0                # частота команд швидкості, Гц
+    altitude: 1.6
+    capture: 0.07
+    settle: 1.5
+    still_speed: 0.06
+    look_time: 1.0
+    critical_distance: 0.28   # аварійна посадка, м
+    watch_ahead: 2.0          # ділянка шляху, яку перевіряє LiDAR, м
+    blocked_clearance: 0.32   # ближча перешкода робить шлях непридатним, м
+    data_timeout: 1.5
+    map_timeout: 5.0
+    preflight_timeout: 240.0
+    arming_timeout: 60.0
+    climb_timeout: 40.0
+    planning_timeout: 20.0
+    leg_timeout: 240.0
+    landing_timeout: 60.0
+    mission_timeout: 900.0
+    min_speed: 0.12
+    lookahead: 0.45
+    brake_gain: 0.7
+    turn_speed: 0.25
+    acceleration: 0.5
+
+recorder:
+  ros__parameters:
+    period: 0.2

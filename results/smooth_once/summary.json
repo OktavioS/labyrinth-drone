@@ -1,0 +1,38 @@
+{
+  "scenario": "clear",
+  "algorithm": "D",
+  "smoothing": "once",
+  "clearance": 0.6,
+  "max_speed": 0.6,
+  "tolerance": 0.2,
+  "success": true,
+  "reason": "",
+  "duration_s": 157.04800000000003,
+  "planned_length_m": 58.478451405178376,
+  "travelled_m": 58.63449063296075,
+  "plans": 10,
+  "replans": 5,
+  "stops": 5,
+  "planning_ms_total": 2630.273295013467,
+  "planning_ms_mean": 263.0273295013467,
+  "expanded_total": 137859,
+  "straight_moves": 713,
+  "diagonal_moves": 253,
+  "turns": 50,
+  "min_distance_m": 0.4642372131347656,
+  "checkpoint_errors_m": [
+    0.035036462039884475,
+    0.04681672641864015,
+    0.035178483745134576,
+    0.041910080745896215,
+    0.026763472844691594
+  ],
+  "checkpoint_true_errors_m": [
+    0.04171652868546579,
+    0.046629197940728444,
+    0.03981326103720747,
+    0.044020576815574225,
+    0.038020906310696365
+  ],
+  "max_localization_error_m": 0.040128898577978626
+}
